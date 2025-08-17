@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f0f0f0;
+    padding: 30px;
+}
+
+#connectBtn {
+    padding: 10px 20px;
+    font-size: 16px;
+}
+
+#transcript {
+    margin-top: 20px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #ccc;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    min-height: 50px;
+}
